@@ -227,7 +227,7 @@ function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 
 /* ---- 進ちょく きろく（日ごと） / 保護者ページ ----
    tv2.html を作るときは week・next・LOGK・UNLK を変えるだけ */
-const CFG={subj:"Tiếng Anh",week:2,next:"EN3.html",need:5,skills:["listen","speak","read","write"],names:{listen:"Nghe",speak:"Nói",read:"Đọc",write:"Viết"}};
+const CFG={subj:"Tiếng Anh",week:2,next:"en3.html",need:5,skills:["listen","speak","read","write"],names:{listen:"Nghe",speak:"Nói",read:"Đọc",write:"Viết"}};
 const LOGK="er_w2_log",UNLK="er_w2_unlock";
 const pad=n=>String(n).padStart(2,"0");
 const ymd=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
